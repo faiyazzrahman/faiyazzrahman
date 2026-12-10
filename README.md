@@ -71,7 +71,7 @@
 
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=faiyazzrahman&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faiyazzrahman&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=faiyazzrahman&theme=github_dark" alt="Most used languages by commit activity" />
 </p>
 
 ---
@@ -79,7 +79,7 @@
 ### 🤝 Connect with Me
 
 - 💼 LinkedIn: [Md Faiyazur Rahman](https://www.linkedin.com/in/faiyazzrahman/)
-- 📧 Email: [mdfyzeram@gmail.com](mailto:mdfyzeram@gmail.com)
+- 📧 Email: [mdfaiyazrahmaneram@gmail.com](mailto:mdfaiyazrahmaneram@gmail.com)
 - 💻 GitHub: [@faiyazzrahman](https://github.com/faiyazzrahman)
 
 ---
