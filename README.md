@@ -1,63 +1,89 @@
-<h1 align="center">Hi, I'm Md Faiyazur Rahman 👋</h1>
-<h3 align="center">Designer. Developer. Dreamer.</h3>
+# Hi, I'm Md Faiyazur Rahman 👋
+
+### Computer Science Graduate | AI/ML Research Enthusiast | Software Developer
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=500&color=F7768E&center=true&vCenter=true&width=435&lines=UI%2FUX+Designer;Full-Stack+Developer;Flutter+%26+Django+Enthusiast;Open+Source+Explorer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=700&color=58A6FF&center=true&vCenter=true&width=550&lines=Exploring+Explainable+AI+%26+Machine+Learning;Building+Practical+Software+Solutions;Interested+in+Research+%26+Innovation;Always+Learning+and+Building" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🎓 Computer Science student passionate about building purposeful tech.
-- 🔭 Currently building **Zone Guard**: A crime reporting app using Flutter + Supabase.
-- 🎯 Focused on **UI/UX**, **Full-Stack Web Development**, and **Mobile App Development**.
-- 💡 I enjoy learning, creating, and simplifying ideas into usable interfaces.
-- 🧠 Learning AI/ML and advanced backend systems.
-- 📝 I also write and document my learning journey.
+- 🎓 BSc in Computer Science and Engineering from **Bangladesh University of Business and Technology (BUBT)**.
+- 📊 CGPA: **3.75 / 4.00**.
+- 🧠 Interested in **Explainable AI, Machine Learning, and Data Science**.
+- 🔬 Completed an undergraduate thesis on telecom customer churn prediction using an explainable and uncertainty-aware ensemble learning framework.
+- 💻 Interested in backend development, mobile applications, and intelligent software systems.
+- 🌱 Continuously developing my skills through practical projects and research.
 
 ---
 
-### 🚀 Tech Stack
+### 🚀 Technical Skills
 
-**Languages & Frameworks:**
-- 💻 Flutter (Dart), Django (Python), HTML, CSS, JavaScript
-- 🔙 Node.js, Java, C/C++
-- 🖌️ Figma for UI/UX prototyping and design
+**Programming**
+- Python, C++, Dart, PHP
 
-**Databases & Tools:**
-- 🗃️ Supabase, Firebase, MySQL, PostgreSQL
-- ⚙️ Git & GitHub, VS Code, Postman, Docker
+**Frameworks & Development**
+- Flutter, Django, HTML, CSS, JavaScript
+
+**AI & Machine Learning**
+- Machine Learning, Data Mining, Model Training
+- Explainable AI (SHAP), Ensemble Learning
+- Model Evaluation, Predictive Analytics
+
+**Databases & Backend**
+- MySQL, PostgreSQL, Firebase, Supabase
+
+**Tools**
+- Git, GitHub, Docker, VS Code, Postman
 
 ---
 
-### 📌 Highlight Projects
+### 🔬 Research Interests
 
-| Project | Description | Stack |
-|--------|-------------|-------|
-| [Zone Guard](https://github.com/faiyazzrahman/zoneguard) | Crime reporting app with location, image, and map features. | Flutter, Supabase |
-| [Fitness Tracker](https://github.com/faiyazzrahman/fitness-tracker) | Multi-database Django app with user body type profiling. | Django, MySQL |
+- Explainable Artificial Intelligence (XAI)
+- Machine Learning and Predictive Modeling
+- Uncertainty Quantification and Model Calibration
+- Trustworthy and Responsible AI
+- Data Mining and Applied AI
 
 ---
 
-### 📈 GitHub Stats
+### 📌 Selected Repositories
+
+| Repository | Focus | Technologies |
+|---|---|---|
+| [XAI Churn](https://github.com/faiyazzrahman/xaichurn) | Research implementation for explainable and uncertainty-aware telecom customer churn prediction. | Python, Machine Learning, SHAP |
+| [Fitness Tracker](https://github.com/faiyazzrahman/fitness-tracker) | Django application exploring BMI-based user profiling and multi-database routing. | Python, Django, MySQL |
+| [Zone Guard](https://github.com/faiyazzrahman/zoneguard) | Community-focused crime reporting application repository. | Flutter, Dart, Supabase |
+
+---
+
+### 🏆 Achievements
+
+- **ICPC 2022** — Honorable Mention.
+- **BUBT AI Business Idea Competition** — 3rd Place.
+
+---
+
+### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=faiyazzrahman&show_icons=true&theme=radical" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=faiyazzrahman&layout=compact&theme=radical" height="150" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=faiyazzrahman&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faiyazzrahman&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
 </p>
 
 ---
 
-### 📫 Connect with Me
+### 🤝 Connect with Me
 
-- 🔗 [LinkedIn](https://www.linkedin.com/in/faiyazzrahman)
-- 📧 mdfyzeram@gmail.com
-- 💻 [GitHub](https://github.com/faiyazzrahman)
-
----
-
-> _“Code is like humor. When you have to explain it, it’s bad.” – Cory House_
+- 💼 LinkedIn: [Md Faiyazur Rahman](https://www.linkedin.com/in/faiyazzrahman/)
+- 📧 Email: [mdfyzeram@gmail.com](mailto:mdfyzeram@gmail.com)
+- 💻 GitHub: [@faiyazzrahman](https://github.com/faiyazzrahman)
 
 ---
 
+<p align="center">
+  <i>Building, learning, researching, and improving — one step at a time.</i>
+</p>
