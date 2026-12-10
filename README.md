@@ -70,7 +70,7 @@
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=faiyazzrahman&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=faiyazzrahman&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faiyazzrahman&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
 </p>
 
